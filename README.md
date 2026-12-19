@@ -9,7 +9,7 @@
 ### 🚀 About Me
 - 👨‍💻 **Frontend Engineer** focused on building high-performance, accessible, and resilient web applications using **React 19**, **TypeScript**, and **Tailwind CSS**.
 - 🎓 Computer Science at **Faculty of Computers and Information, Mansoura University**.
-- ☕ Host & Founder of **قهوة حاسبات** — helping CS students navigate college paths, tech tracks, and software career growth.
+- ☕ Host & Founder of **قهوة حاسبات** (`@amrhesham_dev`) — helping CS students navigate college paths, tech tracks, and software career growth.
 - 🌐 Explore my portfolio: [portfolio-v3-red-five.vercel.app](https://portfolio-v3-red-five.vercel.app/)
 
 ---
@@ -37,6 +37,9 @@
   </a>
   <a href="https://www.linkedin.com/in/amr-hesham-10082a276" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.youtube.com/@amrhesham_dev" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
   <a href="https://www.tiktok.com/@amrhesham_dev" target="_blank">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
